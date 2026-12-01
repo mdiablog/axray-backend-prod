@@ -1,0 +1,5 @@
+# AXray Backend — Archivos ignorados por Git
+.env
+node_modules/
+*.log
+tmp/
